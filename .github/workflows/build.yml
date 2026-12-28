@@ -1,1 +1,38 @@
+name: Superfortress: Warbirds of '45
+description: >-
+  B-29 Superfortress flyer with Little Boy and Fat Man bombs,
+  friendly W/A/S/D controls, and two custom achievements.
+minecraft_version: 1.21.1
+mod_loader: neoforge
+mod_loader_version: TODO-verify-exact-version-for-1.21.1
+java_version: 21
 
+build:
+  status: NOT_BUILT
+  note: >-
+    This is a starter build.yml. A working Gradle runner (e.g. GitHub Actions
+    with a Java 21 setup) is required to compile anything. Nothing here has
+    been compiled or tested. Add the NeoForge/ModDevGradle setup and verify
+    all dependency versions before running.
+
+controls:
+  throttle_up: W
+  slow_down: S
+  steer_left: A
+  steer_right: D
+  drop_bomb: B  # NOTE: 'D' was requested for dropping but is steer-right; bomb drop remapped to a free key - edit to taste
+
+content:
+  - B-29 Superfortress (flyable)
+  - Little Boy bomb item
+  - Fat Man bomb item
+  - Achievement 'Destroyer of Worlds' (Oppenheimer/Bhagavad Gita reference)
+  - Achievement 'First Try' (rare, Fat Man on a village, +200 XP)
+
+achievements:
+  destroyer_of_worlds:
+    trigger: drop either atomic bomb item
+  first_try:
+    trigger: drop Fat Man on a village on the first attempt
+    rarity: rare
+    xp_reward: 200
